@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+<link rel="stylesheet" href="/css/dashboard.css">
+</head>
+<body>
+
+<nav class="sidebar">
+  <img src="/data/images/business-consulting-services-logo-design-vector.jpg" 
+       alt="Company Logo" width="200">
+  <a class="active">Dashboard</a>
+  <a href="applyleave.html">Apply Leave</a>
+  <a href="leavedetails.html">Leave Details</a>
+  <a href="updatedetails.html">Update Details</a>
+  <a href="viewdetails.html">View Details</a>
+  <a href="logout.html">Log out</a>
+</nav>
+
+<div class="main">
+
+  <div class="cards">
+    <div class="card">
+      <h3>Total Leaves</h3>
+      <p id="total">0</p>
+    </div>
+    <div class="card">
+      <h3>Approved</h3>
+      <p id="approved">0</p>
+    </div>
+    <div class="card">
+      <h3>Pending</h3>
+      <p id="pending">0</p>
+    </div>
+  </div>
+  <div class="chart-container">
+    <h3>Working Hours vs Leave Hours</h3>
+    <img src="/data/images/employee_timesheet_data_with_pie_chart_analysis_of_working_hours_slide01.jpg"
+    alt="chart"width=300>
+    <canvas id="hoursChart"></canvas>
+  </div>
+  
+
+</div>
+
+<script src="/js/dashboard.js"></script>
+
+</body>
+</html>

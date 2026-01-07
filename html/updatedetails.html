@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Update Details</title>
+<link rel="stylesheet" href="/css/updatedetails.css">
+</head>
+<body>
+
+<nav class="sidebar">
+  <img src="/data/images/business-consulting-services-logo-design-vector.jpg" 
+       alt="Company Logo" width="200">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="applyleave.html">Apply Leave</a>
+  <a href="leavedetails.html">Leave Details</a>
+  <a class="active">Update Details</a>
+  <a href="viewdetails.html">View Details</a>
+  <a href="logout.html">Log Out</a>
+</nav>
+<center>
+<div class="main">
+  <h2>Update Your Details</h2>
+  <form onsubmit="return updateDetails(event)">
+    <label>Name</label>
+    <input type="text" id="name" required>
+
+    <label>Email</label>
+    <input type="email" id="email" required>
+
+    <label>Department</label>
+    <input type="text" id="department" required>
+
+    <label>Phone</label>
+    <input type="text" id="phone" required>
+
+    <button type="submit">Update</button>
+    <p id="msg"></p>
+  </form>
+</div>
+</center>
+<script src="/js/updatedetails.js"></script>
+</body>
+</html>

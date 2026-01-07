@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="/css/admin-dashboard.css">
+</head>
+<body>
+
+
+<nav class="sidebar">
+  <img src="/data/images/business-consulting-services-logo-design-vector.jpg" 
+    alt="Company Logo" width="200">
+  <a class="active">Dashboard</a>
+  <a href="applyleave.html">Apply Leave</a>
+  <a href="leavedetails.html">Leave Details</a>
+  <a href="updatedetails.html">Update Details</a>
+  <a href="viewdetails.html">View Details</a>
+  <a href="logout.html">Log Out</a>
+</nav>
+
+<div class="main">
+  <div class="cards">
+    <div class="card">
+      <h3>Total Employees</h3>
+      <p id="totalEmployees">0</p>
+    </div>
+    <div class="card">
+      <h3>Total Leaves</h3>
+      <p id="totalLeaves">0</p>
+    </div>
+    <div class="card">
+      <h3>Pending Leaves</h3>
+      <p id="pendingLeaves">0</p>
+    </div>
+  </div>
+
+  <div class="table-container">
+    <h3>All Leave Applications</h3>
+    <table id="leaveTable">
+      <tr>
+        <th>Leave ID</th>
+        <th>Employee Name</th>
+        <th>Start Date</th>
+        <th>End Date</th>
+        <th>Reason</th>
+        <th>Status</th>
+      </tr>
+    </table>
+  </div>
+</div>
+
+<script src="/js/admin-dashboard.js"></script>
+</body>
+</html>

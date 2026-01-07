@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apply Leave</title>
+<link rel="stylesheet" href="/css/applyleave.css">
+</head>
+<body>
+
+
+<nav class="sidebar">
+  
+  <img src="/data/images/business-consulting-services-logo-design-vector.jpg" 
+    alt="Company Logo" width="200">
+  <a href="dashboard.html">Dashboard</a>
+  <a class="active">Apply Leave</a>
+  <a href="leavedetails.html">Leave Details</a>
+  <a href="updatedetails.html">Update Details</a>
+  <a href="viewdetails.html">View Details</a>
+  <a href="logout.html">Log Out</a>
+</nav>
+
+<div class="main">
+  <form onsubmit="return applyLeave(event)">
+    <label>Start Date</label>
+    <input type="date" id="startDate" required>
+
+    <label>End Date</label>
+    <input type="date" id="endDate" required>
+
+    <label>Reason</label>
+    <textarea id="reason" rows="4" required></textarea>
+
+    <button type="submit">Apply</button>
+    <p id="msg"></p>
+  </form>
+</div>
+
+<script src="/js/applyleave.js"></script>
+</body>
+</html>
